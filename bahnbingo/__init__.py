@@ -1,5 +1,5 @@
 #!/usr/bin/env nix-shell
-#!nix-shell -i python3.11 -p "python311.withPackages(ps: with ps; [ pyvips flask ])"
+#!nix-shell -i python3.14 -p "python314.withPackages(ps: with ps; [ pyvips flask ])"
 
 from flask import Flask, request, jsonify, send_file
 import json
